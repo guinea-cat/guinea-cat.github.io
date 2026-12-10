@@ -12,10 +12,12 @@
     root.setAttribute('data-theme', theme);
     document.querySelectorAll('[data-theme-toggle]').forEach(function (button) {
       var next = theme === 'dark' ? 'light' : 'dark';
-      button.setAttribute('aria-label', 'Switch to ' + next + ' mode');
-      button.title = 'Switch to ' + next + ' mode';
+      var zh = root.lang === 'zh-CN';
+      var title = zh ? (next === 'dark' ? '切换至深色模式' : '切换至浅色模式') : 'Switch to ' + next + ' mode';
+      button.setAttribute('aria-label', title);
+      button.title = title;
       var label = button.querySelector('[data-theme-label]');
-      if (label) label.textContent = next === 'dark' ? 'Dark' : 'Light';
+      if (label) label.textContent = zh ? (next === 'dark' ? '深色' : '浅色') : (next === 'dark' ? 'Dark' : 'Light');
     });
   }
   function preferredTheme() { return preference || (media.matches ? 'dark' : 'light'); }

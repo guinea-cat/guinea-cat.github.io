@@ -58,3 +58,21 @@ h2 { border-color:var(--line); }
   .theme-toggle { display:none !important; }
   body { background:#fff !important; color:#20252b !important; }
 }
+
+/* Language switch, aligned with the existing light/dark control. */
+.language-toggle {
+  display:inline-flex; align-items:center; justify-content:center;
+  padding:6px 10px; border:1px solid var(--control-line); border-radius:6px;
+  color:var(--nav-ink); background:var(--paper); font-size:13px;
+  line-height:1.25; font-weight:500; white-space:nowrap; text-decoration:none;
+}
+.language-toggle:hover { background:var(--soft); border-color:var(--accent); color:var(--accent); text-decoration:none; }
+.language-toggle:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+.nav .links { gap:18px; }
+html[lang="zh-CN"] body { font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC","Segoe UI",Arial,sans-serif; }
+html[lang="zh-CN"] .eyebrow { letter-spacing:1px; }
+@media (max-width:850px) {
+  .nav { flex-wrap:wrap; gap:10px; padding-top:10px; padding-bottom:10px; }
+  .nav .links { flex-wrap:wrap; gap:10px 14px; }
+}
+@media print { .language-toggle { display:none !important; } }
