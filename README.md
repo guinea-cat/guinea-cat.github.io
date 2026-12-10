@@ -1,22 +1,12 @@
+# Yunlin He — Academic homepage
 
-# 🚀 个人主页上线最终指南
+Responsive static HTML. No API keys, JavaScript frameworks, or build dependencies.
 
-## 🏁 为什么点完 Save “没反应”？
-其实 GitHub 已经开始工作了！它正在后台帮你把代码转换成网页。
+- index.html: academic homepage
+- cv.html: printable preliminary academic CV
+- profile.webp: profile portrait
 
-### 1. 查看部署进度
-1. 点击仓库顶部的 **Actions** 选项卡。
-2. 你会看到一个名为 `pages build and deployment` 的任务。
-3. 当圆圈变成 **绿色打钩** ✅ 时，说明网站正式上线！
+## GitHub Pages
+For a root user site, rename this repository to guinea-cat.github.io, then select Settings > Pages > Deploy from a branch > main > / (root). The site URL will be https://guinea-cat.github.io/ once deployment succeeds.
 
-### 2. 获取你的专属网址
-1. 回到 **Settings > Pages**。
-2. 刷新页面，你会看到顶部出现一行字：**“Your site is live at ...”**。
-3. 点击那个链接，见证奇迹的时刻！
-
-## 📂 仓库结构提示
-确保你的 `index.html` 就在仓库的最外面，不要放进文件夹里，否则 GitHub Pages 会找不到大门。
-
-## 🛠 如果打开是空白？
-- **稍微等等**：部署完可能需要 1 分钟左右才能在全球范围内访问。
-- **清除缓存**：尝试按 `Ctrl + F5` 强制刷新浏览器。
+Update the HTML when research projects and the CV are ready. Do not publish unpublished manuscript titles, drafts, or private information. If a real API key was ever committed, revoke or rotate it; deleting files does not erase Git history.
