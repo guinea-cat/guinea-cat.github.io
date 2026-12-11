@@ -76,3 +76,54 @@ html[lang="zh-CN"] .eyebrow { letter-spacing:1px; }
   .nav .links { flex-wrap:wrap; gap:10px 14px; }
 }
 @media print { .language-toggle { display:none !important; } }
+
+/* Refined academic typography and date alignment. */
+.row, .award {
+  grid-template-columns: 156px minmax(0, 1fr);
+  column-gap: 22px;
+  align-items: start;
+}
+.date {
+  font-variant-numeric: tabular-nums;
+  line-height: 1.6;
+}
+.award {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  line-height: 1.6;
+}
+.award .date {
+  white-space: nowrap;
+  padding-top: 2px;
+}
+.award > span:last-child {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+.award strong { font-weight: 600; }
+.fact strong {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.fact small { line-height: 1.45; }
+.course { line-height: 1.7; }
+:root { scroll-padding-top: 85px; }
+@media screen and (max-width: 850px) {
+  :root { scroll-padding-top: 128px; }
+}
+@media screen and (max-width: 640px) {
+  .row, .award {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+  .award .date { padding-top: 0; }
+  .award { font-size: 14px; }
+  .facts .fact strong { font-size: clamp(15px, 4.6vw, 19px); }
+  .tools { flex-wrap: wrap; }
+}
+@media screen and (max-width: 380px) {
+  :root { scroll-padding-top: 150px; }
+  .facts .fact { padding-left: 8px; padding-right: 8px; }
+}
